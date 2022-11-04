@@ -1,4 +1,6 @@
 Welcome to the Florida-Kid-Simulator-v1.4 wiki!
+# Important
+This is not done I am making 1.4 currently, its not at a playable state, please be patient and play 1.2 until im done with 1.4
 
 # Controls
 ### Movement

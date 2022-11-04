@@ -18,7 +18,3 @@ Shift - Speak (Multiplayer)
 Tab - Leaderboard (Multiplayer)
 # Other Info
 There is already a multiplayer, its v1.3, but its very broken, I recommend playing just v1.2 as for its better. This will be the better multiplayer update to my game where I will do my best to remake my games multiplayer so it actually functions.
-
-[My website](https://florida-kid-simulator.weebly.com/)
-[My discord server](https://discord.gg/xmhVVZp8te)
-[My itch.io](https://littletimmy52.itch.io/florida-kid-simulator)

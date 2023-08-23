@@ -1,21 +1,21 @@
 Welcome to the Florida-Kid-Simulator-v1.4 wiki!
 # Important
-This is not done I am making 1.4 currently, its not at a playable state, please be patient and play 1.2 until im done with 1.4
+This is not done I am making 1.4 currently, its not at a playable state, please be patient and play 1.2 until I'm done with 1.4
 
 # Controls
 ### Movement
-W - forward\
-A - Left\
-S - Down\
-D - Right\
+W - forward <br/>
+A - Left <br/>
+S - Down <br/>
+D - Right <br/>
 Space - Jump
 ### Other
 
-Esc - Pause\
-F1 - First person\
-F2 - Second person\
-F3 - Third person\
-Shift - Speak (Multiplayer)\
+Esc - Pause <br/>
+F1 - First person <br/>
+F2 - Second person <br/>
+F3 - Third person <br/>
+Shift - Speak (Multiplayer) <br/>
 Tab - Leaderboard (Multiplayer)
 
 # Other Info
